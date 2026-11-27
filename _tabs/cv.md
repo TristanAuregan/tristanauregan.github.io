@@ -9,8 +9,7 @@ icon: fa-solid fa-address-card
 # Research History
 
 #### 2023 - 2026: Post Doc in École Normale Supérieure
-Junior research chair of [Institut Philippe Meyer](https://www.lpens.ens.psl.eu/institut-philippe-meyer/)
-Working within the [Non-Linear Physics](https://www.lpens.ens.psl.eu/recherche/flu-int/equipe-15/) group.
+Junior research chair of [Institut Philippe Meyer](https://www.lpens.ens.psl.eu/institut-philippe-meyer/), within the [Non-Linear Physics](https://www.lpens.ens.psl.eu/recherche/flu-int/equipe-15/) group.
 * Surfactants kinetics and fragmentation
 * Two phase turbulence
 
