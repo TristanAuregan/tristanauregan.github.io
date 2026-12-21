@@ -11,7 +11,7 @@ I'm a post-doc researcher in physics, currently working within the [Non-Linear p
 
 My work focuses on fluid mechanics, with a particular interest in interface dynamics and fluid-structure interactions. I have worked on a variety of problems, with fundamental interests as well as applications ranging from climate physics to the efficiency of bioinspired propulsion. My approach is to carry out model experiments on a laboratory scale supported by theoretical modelling and the use of numerical data. My work has also been enriched by multidisciplinary approaches, at the interface with life sciences and geophysics.
 ### Links: 
-- [Linkedin](https://www.linkedin.com/in/tristan-auregan)
-- [Google scholar](https://scholar.google.com/citations?user=-2ss_U8AAAAJ&hl=fr)
+- [LinkedIn](https://www.linkedin.com/in/tristan-auregan)
+- [Google Scholar](https://scholar.google.com/citations?user=-2ss_U8AAAAJ)
 
 Contact me via tristan.auregan(at)gmail.com. 

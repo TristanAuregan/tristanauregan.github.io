@@ -54,7 +54,7 @@
 
 - title: "Shape reconfiguration for underwater propeller efficiency improvement"
   image: "assets/img/chordwise-hero.png"
-  description: "How a propeller with flexible blades can passively adapt to a change of external conditions to remain optimally efficient. With a combination of experiments and scaling law, we demonstrate how this techhnology can be implemented."
+  description: "How a propeller with flexible blades can passively adapt to a change of external conditions to remain optimally efficient. With a combination of experiments and scaling law, we demonstrate how this technology can be implemented."
   reference: "Aurégan, T., Thiria, B., & Courrech du Pont, S. (2024). **Physical Review Fluids**, 9(7), 074402."
   url: https://doi.org/10.1103/PhysRevFluids.9.074402
 
