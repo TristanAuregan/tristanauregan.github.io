@@ -1,3 +1,9 @@
+- title: "Advances in understanding the role of salt and surfactants on aerosol and drop emission by collective bubble bursting"
+  image: "assets/img/thumb_bub.jpeg"
+  description: "Review of recent results on the effects of surfactants and salt on aerosol production through bubble bursting."
+  reference: "Aurégan, T., Mazzatenta, M., Koblensky, S., & Deike, L., (2026). **Physical Review Fluids**, 11(11), 110502."
+  url: https://doi.org/10.1103/tv7k-pz1n
+
 - title: "Fast and slow surfactants in turbulence-driven bubble breakup"
   image: "assets/img/breakup.jpeg"
   description: "Experiments and theory on the spreading of surfactants in air-liquid-air sheets, highlighting the role of solubility in the dynamics."
