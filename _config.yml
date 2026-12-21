@@ -9,7 +9,7 @@ theme: jekyll-theme-chirpy
 lang: en
 
 # Change to your timezone › https://kevinnovak.github.io/Time-Zone-Picker
-timezone: America/New_York
+timezone: Europe/Paris
 
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
@@ -31,14 +31,14 @@ social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
   name: Tristan Aurégan
-  email: tristan.auregan@gmail.com # change to your email address
+  email: "tristan.auregan@gmail.com" # change to your email address
   links:
     # The first element serves as the copyright owner's link
     - https://scholar.google.com/citations?user=-2ss_U8AAAAJ # change to your Google Scholar homepage
     - https://github.com/TristanAuregan # change to your GitHub homepage
+    - https://www.linkedin.com/in/tristan-auregan
     # Uncomment below to add more social links
     # - https://www.facebook.com/username
-    # - https://www.linkedin.com/in/username
 
 # Site Verification Settings
 webmaster_verifications:
@@ -146,7 +146,7 @@ pwa:
 paginate: 10
 
 # The base URL of your site
-baseurl: tristanauregan.github.io
+baseurl: ""
 
 # ------------ The following options are not recommended to be modified ------------------
 

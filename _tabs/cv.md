@@ -8,13 +8,13 @@ icon: fa-solid fa-address-card
 
 # Research History
 
-#### 2026 - Present: Post Doc in École Normale Supérieure
+#### 2026 - Present: Postdoc in École Normale Supérieure
 Junior research chair of [Institut Philippe Meyer](https://www.lpens.ens.psl.eu/institut-philippe-meyer/), within the [Non-Linear Physics](https://www.lpens.ens.psl.eu/recherche/flu-int/equipe-15/) group.
 * Surfactants kinetics and fragmentation
 * Two phase turbulence
 
-#### 2023 - 2026: Post Doc in Princeton University
-Working with [Luc Deike](https://ldeike.princeton.edu/) on experimental air / sea interactions.
+#### 2023 - 2026: Postdoc in Princeton University
+Working with [Luc Deike](https://ldeike.princeton.edu/) on experimental air/sea interactions.
 * Role of surfactants on turbulent breakup
 * Effect of wind on the lifetime of surface bubbles or thin films
 * Role of salt on aerosol generation
